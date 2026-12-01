@@ -33,7 +33,8 @@ async function load(path) {
 // ---------- shared pieces ----------
 function chrome(c, page) {
   const nav = [["index.html", "Home", "home"], ["blog.html", "Writing", "blog"],
-    ["podcast.html", "Podcast", "podcast"], ["videos.html", "Videos", "videos"]];
+    ["podcast.html", "Podcast", "podcast"], ["videos.html", "Videos", "videos"],
+    ["about.html", "About Me", "about"]];
   document.querySelector("header.site").innerHTML = `
     <a class="brand" href="index.html">${esc(c.siteName)}</a>
     <nav>${nav.map(([h, l, k]) =>
@@ -165,6 +166,16 @@ const pages = {
       <p><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Watch on YouTube →</a></p>
       ${more.length ? `<h2 class="list-title">More in ${esc(v.category)}</h2><div class="video-grid">${more.map(videoCard).join("")}</div>` : ""}`;
   },
+
+  about(c) {
+    const a = c.aboutMe || {};
+    return `
+      <section class="page-head"><h1>About Me</h1>
+        <p>${esc(a.intro)}</p></section>
+      ${(a.sections || []).map((s) => `
+        <div><h2 class="list-title">${esc(s.heading)}</h2>
+        <p class="about">${esc(s.text)}</p></div>`).join("")}`;
+  },
 };
 
 (async () => {
@@ -173,9 +184,10 @@ const pages = {
   try {
     const [c, feed] = await Promise.all([load("data/content.json"), load("data/posts.json").catch(() => ({ posts: [] }))]);
     chrome(c, page);
-    main.innerHTML = pages[page](c, sortByDate(feed.posts));
+    // Pages without a renderer (404) keep the text written in their HTML.
+    if (pages[page]) main.innerHTML = pages[page](c, sortByDate(feed.posts));
   } catch (e) {
-    main.innerHTML = `<p class="empty">Couldn't load the site content. If you opened this file directly, run a local server instead (see README).</p>`;
+    if (pages[page]) main.innerHTML = `<p class="empty">Couldn't load the site content. If you opened this file directly, run a local server instead (see README).</p>`;
     console.error(e);
   }
 })();

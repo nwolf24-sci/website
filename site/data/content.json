@@ -3,6 +3,28 @@
   "tagline": "Writing, conversations, and videos.",
   "about": "I'm a materials chemist in San Francisco. TODO",
 
+  "aboutMe": {
+    "intro": "Placeholder: a one or two sentence introduction about who you are and what this site is for.",
+    "sections": [
+      {
+        "heading": "Background",
+        "text": "Placeholder: where you studied, where you've worked, and how you got into your field."
+      },
+      {
+        "heading": "What I work on",
+        "text": "Placeholder: your current work, research interests, or projects."
+      },
+      {
+        "heading": "Outside of work",
+        "text": "Placeholder: hobbies, interests, or anything else you'd like readers to know."
+      },
+      {
+        "heading": "Get in touch",
+        "text": "Placeholder: how you'd like people to contact you, and what you're happy to hear about."
+      }
+    ]
+  },
+
   "substackUrl": "https://nathanrwolf.substack.com",
   "showSubscribeBox": true,
 

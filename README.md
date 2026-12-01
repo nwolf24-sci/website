@@ -1,11 +1,12 @@
 # Your personal site
 
-This is a free, fast personal website with four sections:
+This is a free, fast personal website with five sections:
 
 - **Writing**: lists your Substack posts automatically. Each post links to Substack, so the views count there.
 - **Podcast**: shows Spotify players for your show and its episodes.
 - **Videos**: shows your YouTube videos grouped by category. Each video gets its own page.
 - **Home**: shows the latest from each section, plus a Substack subscribe box.
+- **About Me**: shows an introduction and a few headed sections about you.
 
 It's hosted free on **GitHub Pages**. A custom domain is the only cost.
 
@@ -30,6 +31,7 @@ All content lives in one file, **`site/data/content.json`**. Edit it on GitHub b
 |---|---|---|
 | Your Substack | `substackUrl` (and `social.substack`) | `https://yourname.substack.com` |
 | Name, tagline, bio | `siteName`, `tagline`, `about` | Plain text |
+| About Me page | `aboutMe.intro` and `aboutMe.sections` | An introduction, then a `heading` and `text` for each section |
 | Podcast show player | `podcast.spotifyShowUrl` | The Spotify link for your show |
 | Podcast episode | add to `podcast.episodes` | `title`, `date` (YYYY-MM-DD), `spotifyUrl`, `notes` |
 | Listen-on buttons | `podcast.listenOn` | Links to Spotify, Apple, and RSS. Leave any blank to hide it. |
