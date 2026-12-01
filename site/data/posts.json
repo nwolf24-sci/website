@@ -1,0 +1,22 @@
+{
+  "updated": null,
+  "source": null,
+  "posts": [
+    {
+      "sample": true,
+      "title": "Sample post: this list fills itself from your Substack",
+      "link": "https://substack.com",
+      "date": "2026-11-20T12:00:00+00:00",
+      "excerpt": "Once you put your Substack address in content.json and deploy, this sample disappears and your real posts show up here, each linking back to Substack so the views land there.",
+      "image": ""
+    },
+    {
+      "sample": true,
+      "title": "Another sample post",
+      "link": "https://substack.com",
+      "date": "2026-11-05T12:00:00+00:00",
+      "excerpt": "The site checks your Substack feed every six hours and whenever you push a change, so new posts appear without you touching the site.",
+      "image": ""
+    }
+  ]
+}

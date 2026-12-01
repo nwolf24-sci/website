@@ -1,0 +1,44 @@
+{
+  "siteName": "Nathan Wolf",
+  "tagline": "Writing, conversations, and videos.",
+  "about": "I'm a materials chemist in San Francisco. This is home base for my essays, my podcast, and my videos. Edit this paragraph in site/data/content.json.",
+
+  "substackUrl": "https://YOURNAME.substack.com",
+  "showSubscribeBox": true,
+
+  "social": {
+    "substack": "https://YOURNAME.substack.com",
+    "youtube": "",
+    "linkedin": "",
+    "email": ""
+  },
+
+  "podcast": {
+    "title": "The Podcast",
+    "description": "A short description of your show. What it's about, who it's for, and how often new episodes come out.",
+    "spotifyShowUrl": "",
+    "listenOn": {
+      "Spotify": "",
+      "Apple Podcasts": "",
+      "RSS": ""
+    },
+    "episodes": [
+      {
+        "title": "Episode 1: Example episode (replace me)",
+        "date": "2026-11-15",
+        "spotifyUrl": "",
+        "notes": "Paste the episode's Spotify link into spotifyUrl and a player appears here. Delete this example when you add your own."
+      }
+    ]
+  },
+
+  "videos": [
+    {
+      "youtube": "",
+      "title": "Example video (replace me)",
+      "date": "2026-11-10",
+      "category": "Talks",
+      "description": "Paste a YouTube link into the youtube field. Each video gets its own page, and videos are grouped by category on the Videos page."
+    }
+  ]
+}
