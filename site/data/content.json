@@ -1,13 +1,13 @@
 {
-  "siteName": "Nathan Wolf",
+  "siteName": "Nathan Wolf - How Chem",
   "tagline": "Writing, conversations, and videos.",
-  "about": "I'm a materials chemist in San Francisco. This is home base for my essays, my podcast, and my videos. Edit this paragraph in site/data/content.json.",
+  "about": "I'm a materials chemist in San Francisco. TODO",
 
-  "substackUrl": "https://YOURNAME.substack.com",
+  "substackUrl": "https://nathanrwolf.substack.com",
   "showSubscribeBox": true,
 
   "social": {
-    "substack": "https://YOURNAME.substack.com",
+    "substack": "https://nathanrwolf.substack.com",
     "youtube": "",
     "linkedin": "",
     "email": ""
